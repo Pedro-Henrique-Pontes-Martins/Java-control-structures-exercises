@@ -14,5 +14,7 @@ public class Exercise01 {
         for(int i = 1; i <= 10; i++){
             System.out.printf("%s x %s = %s \n", number, i, number * i);
         }
+
+        scanner.close();
     }
 }
